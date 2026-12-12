@@ -2,15 +2,15 @@
 
 A secure enterprise knowledge and workflow intelligence platform.
 
-> **Status: planned.** This repository is a starting point. It does not yet contain a working application, model, tests, or a live deployment.
+> **Status: local prototype.** A small lexical search demo uses fictional documents. It does not generate answers or connect to enterprise data, and there is no verified public deployment yet.
 
 ## First milestone
 
-Implement permission-aware indexing, retrieval, and auditable workflows.
+Run `python app.py` with Python 3.10+, then open http://127.0.0.1:8004. Run `python -m unittest -v` for tests. The API filters documents before computing ranking statistics and returns document references. The public handler is fixed to the guest role; it does not accept a caller-supplied role.
 
 ## Progress and evidence
 
-Implementation and verification results will be added as work is completed. There are no measured benchmarks or public demo URLs to report yet.
+This is a small in-memory lexical search demo over fictional documents. It has no authentication, production tenant isolation, document upload, vector or graph retrieval, model, workflow automation, audit logging, or performance benchmarks. The role system is a demonstration, not an identity provider. Do not use real private documents.
 
 <!-- ecosystem-links:start -->
 ## Explore the ecosystem
