@@ -2,7 +2,7 @@
 
 A secure enterprise knowledge and workflow intelligence platform.
 
-> **Status: local prototype.** A small lexical search demo uses fictional documents. It does not generate answers or connect to enterprise data, and there is no verified public deployment yet.
+> **Status: live prototype.** Try the [EnterpriseMind demo](https://enterprisemind-rho.vercel.app/). It uses fictional documents and lexical search; it does not generate answers or connect to enterprise data.
 
 ## First milestone
 
@@ -10,7 +10,7 @@ Run `python app.py` with Python 3.10+, then open http://127.0.0.1:8004. Run `pyt
 
 ## Progress and evidence
 
-This is a small in-memory lexical search demo over fictional documents. It has no authentication, production tenant isolation, document upload, vector or graph retrieval, model, workflow automation, audit logging, or performance benchmarks. The role system is a demonstration, not an identity provider. Do not use real private documents.
+This is a small in-memory lexical search demo over fictional documents. It has no authentication, production tenant isolation, document upload, vector or graph retrieval, model, workflow automation, audit logging, or performance benchmarks. The role system is a demonstration, not an identity provider; all source data is public. Do not use real private documents. On 13 December 2026, the public page, guest search, and rejection of a role override were checked.
 
 <!-- ecosystem-links:start -->
 ## Explore the ecosystem
